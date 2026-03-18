@@ -1,8 +1,8 @@
 ---
-- name: Install and restart Apache2 using command module
+- name: Install and restart Apache2 using command module by sushant s,
   hosts: webservers
-  become: yes
   connection: local
+  become: yes
 
   tasks:
 
@@ -25,4 +25,4 @@
       command: systemctl enable apache2
 
     - name: Restart apache2 service
-      command: systemctl restart apache2(base)
+      command: systemctl restart apache2
